@@ -136,7 +136,7 @@
       const fiyatlar = bosHaftalar.map(k => veri[k].fiyat).filter(f => typeof f === 'number' && f > 0);
       if (fiyatlar.length && Math.min(...fiyatlar) !== tekne.fiyat) { tekne.fiyat = Math.min(...fiyatlar); filoKur(); }
     }
-    // hours: Freya Saturday 15:00 – Friday 12:00; other boats Saturday 15:00 – Friday 12:00 skippered / the following Saturday 09:00 bareboat (filo.js saat, K-090)
+    // hours: Freya Saturday 15:00 – Friday 12:00; other boats Saturday 15:00 – Friday 12:00 skippered / the following Saturday 09:00 bareboat (filo.js saat, K-091)
     if (not) not.innerHTML = (tekne.saat ? tekne.saat[EN ? 1 : 0] : (EN ? 'Saturday 15:00 – Friday' : 'Cumartesi 15:00 – Cuma')) + (tekne.fiyat ? ' · ' + adHtml(tekne.ad) + (EN ? ' weekly from <span class="kirmizi">' + fiyatYaz(tekne.fiyat) + ' EUR</span>' : ' haftalık <span class="kirmizi">' + fiyatYaz(tekne.fiyat) + " EUR</span>'dan") : '');
     if (!haftalar.length && tekne.takvim === 'canli') { liste.replaceChildren(yedekSatir); return; }
     if (tekne.takvim === 'sor') {
