@@ -81,7 +81,12 @@
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
 
-    if (week.durum === 'ozel') {
+    if (week.durum === 'on-rezervasyon') {
+      link.className = 'week-card-2026 week-card-2026--onrez';
+      link.appendChild(el('div', 'week-card-2026__dates', range));
+      if (price) link.appendChild(el('div', 'week-card-2026__price', price));
+      link.appendChild(el('div', 'week-card-2026__status', (EN ? 'Pre-booking pending' : 'Ön rezervasyon var')));
+    } else if (week.durum === 'ozel') {
       link.className = 'week-card-2026 week-card-2026--ozel';
       link.appendChild(el('span', 'week-card-2026__badge', (EN ? 'Special Offer' : 'Özel Teklif')));
       link.appendChild(el('div', 'week-card-2026__dates', range));

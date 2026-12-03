@@ -476,6 +476,10 @@ body.redesign-2026 .faq-body-inner { border-top-color: var(--border); font-size:
 .week-card-2026__badge { align-self: flex-start; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-navy); background: var(--flame); padding: 4px 10px; border-radius: var(--radius-pill); }
 @media (hover: hover) and (pointer: fine) { .week-card-2026--ozel:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(255,87,20,0.18); } }
 
+.week-card-2026--onrez { border-top: 3px dashed var(--navy-2); }
+.week-card-2026--onrez .week-card-2026__status { background: var(--navy-3); color: var(--text-navy); }
+@media (hover: hover) and (pointer: fine) { .week-card-2026--onrez:hover { border-color: var(--navy-2); transform: translateY(-3px); box-shadow: 0 10px 26px rgba(14,42,71,0.14); } }
+
 .week-card-2026--dolu { opacity: 0.55; background: var(--navy-3); cursor: not-allowed; }
 .week-card-2026--dolu .week-card-2026__status { background: var(--border); color: var(--text-muted); }
 
