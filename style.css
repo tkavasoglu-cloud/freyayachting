@@ -978,10 +978,10 @@ footer { background: var(--navy-deep); padding: 80px 28px 0; }
   display: flex; justify-content: space-between; align-items: center;
   flex-wrap: wrap; gap: 12px; padding: 28px 0;
 }
-.footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.18); }
+.footer-bottom p { font-size: 0.875rem; color: rgba(255,255,255,0.72); }
 .footer-bottom-tagline {
   font-family: var(--font-serif); font-style: italic;
-  color: rgba(201,152,64,0.28) !important;
+  color: var(--gold-lt) !important;
 }
 
 .social-link {
@@ -1033,7 +1033,13 @@ footer { background: var(--navy-deep); padding: 80px 28px 0; }
   .fleet-grid { gap: 18px; }
   .fleet-grid > * { flex-basis: 100%; }
   .contact-card { padding: 28px 22px; }
-  .footer-grid { gap: 36px; padding-bottom: 48px; }
+  .footer-grid { gap: 28px; padding-bottom: 32px; }
+  footer { padding-top: 56px; }
+  .footer-brand p { line-height: 1.6; }
+  .footer-col-title { margin-bottom: 12px; }
+  .footer-col ul { gap: 6px; }
+  .footer-col ul li { line-height: 1.5; }
+  .footer-bottom { gap: 4px; padding: 20px 0; }
   .footer-col { flex: 1 1 120px; }
   .btn { padding: 13px 24px; font-size: 13px; }
   .hero-actions { gap: 10px; }
