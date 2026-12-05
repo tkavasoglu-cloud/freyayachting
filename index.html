@@ -38,6 +38,16 @@
 <link rel="stylesheet" href="style.css"/>
 <link rel="stylesheet" href="site.css"/>
 <link rel="stylesheet" href="home.css"/>
+<style>
+.yorum-kartlar{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 16px;padding:0 0 8px;-webkit-overflow-scrolling:touch}
+.yorum-kartlar .yorum-kart{flex:0 0 calc((100% - 32px) / 3);scroll-snap-align:start;box-sizing:border-box;background:var(--navy);color:var(--text-on-navy);border:1px solid var(--border);border-radius:var(--radius-card);padding:20px;display:flex;flex-direction:column;gap:10px}
+.yorum-kartlar .yorum-ust{display:flex;flex-direction:column;gap:4px}
+.yorum-kartlar .yorum-isim{margin:0;font-weight:700;color:var(--text-on-navy)}
+.yorum-kartlar .yorum-yildiz{color:var(--gold-lt);letter-spacing:2px}
+.yorum-kartlar .yorum-metin{margin:0;flex:1;color:var(--text-on-navy)}
+.yorum-kartlar .yorum-kaynak{margin:0;font-size:13px;color:var(--text-on-navy-muted)}
+@media (max-width:760px){.yorum-kartlar .yorum-kart{flex-basis:85%}}
+</style>
 </head>
 <body class="redesign-2026">
 <script type="application/ld+json">
@@ -375,22 +385,28 @@
       <p style="margin:0 0 8px"><a href="https://g.page/r/CRzlfmJs9YZuEBM" target="_blank" rel="noopener">Google'da 44 yorum, hepsi 5 yıldız.</a></p>
       <p style="margin:0 0 8px"><a href="https://www.clickandboat.com/en/boat-rental/fethiye/sailboat/bavaria-46-cruiser-5k916y" target="_blank" rel="noopener">Click&amp;Boat'ta 5 üzerinden 4,9 puan, 19 yorum.</a></p>
       <p style="margin:0 0 16px"><a href="https://www.tripadvisor.com.tr/Attraction_Review-g298031-d34485992-Reviews-Freya_Yachting-Fethiye_Mugla_Province_Turkish_Aegean_Coast.html" target="_blank" rel="noopener">TripAdvisor'da 5,0 puan (4 yorum)</a></p>
-      <blockquote style="margin:0 0 14px">
-        <p style="margin:0">“Hem Göcek hem Marmaris tatilimiz için 3 senedir tercihimiz. Temizliği ve konforu müthiş.”</p>
-        <cite style="display:block;margin-top:6px;font-size:13px;font-style:normal;color:#9aa5b4">Arda D., Google</cite>
-      </blockquote>
-      <blockquote style="margin:0 0 14px">
-        <p style="margin:0">“Tolga Kaptan, tecrübesiyle güven veren…”</p>
-        <cite style="display:block;margin-top:6px;font-size:13px;font-style:normal;color:#9aa5b4">Kaan K., Google</cite>
-      </blockquote>
-      <blockquote style="margin:0 0 14px">
-        <p style="margin:0">“2027 yazı için bir sonraki geziyi de ayırttık; üst üste dördüncü yılımız olacak.”</p>
-        <cite style="display:block;margin-top:6px;font-size:13px;font-style:normal;color:#9aa5b4">Joergen J., Google, çeviri</cite>
-      </blockquote>
-      <blockquote style="margin:0 0 16px">
-        <p style="margin:0">“Hava ve rüzgâr ne olursa olsun Tolga hep sakindi; ilk günden kendimizi tamamen güvende hissettik.”</p>
-        <cite style="display:block;margin-top:6px;font-size:13px;font-style:normal;color:#9aa5b4">Clara, Click&amp;Boat yorumundan, Mayıs 2026</cite>
-      </blockquote>
+      <div class="yorum-kartlar" tabindex="0" aria-label="Misafir yorumları">
+        <div class="yorum-kart">
+          <div class="yorum-ust"><p class="yorum-isim">Arda D.</p><span class="yorum-yildiz" role="img" aria-label="5 yıldız">★★★★★</span></div>
+          <p class="yorum-metin">“Hem Göcek hem Marmaris tatilimiz için 3 senedir tercihimiz. Temizliği ve konforu müthiş.”</p>
+          <p class="yorum-kaynak">Google</p>
+        </div>
+        <div class="yorum-kart">
+          <div class="yorum-ust"><p class="yorum-isim">Saynur E.</p><span class="yorum-yildiz" role="img" aria-label="5 yıldız">★★★★★</span></div>
+          <p class="yorum-metin">“Deneyimli ve sakin kaptan ile tüm bir haftayı huzurla geçirebilirsiniz.”</p>
+          <p class="yorum-kaynak">Google</p>
+        </div>
+        <div class="yorum-kart">
+          <div class="yorum-ust"><p class="yorum-isim">Joergen J.</p><span class="yorum-yildiz" role="img" aria-label="5 yıldız">★★★★★</span></div>
+          <p class="yorum-metin">“2027 yazı için bir sonraki geziyi de ayırttık; üst üste dördüncü yılımız olacak.”</p>
+          <p class="yorum-kaynak">Google, çeviri</p>
+        </div>
+        <div class="yorum-kart">
+          <div class="yorum-ust"><p class="yorum-isim">Clara</p><span class="yorum-yildiz" role="img" aria-label="5 yıldız">★★★★★</span></div>
+          <p class="yorum-metin">“Hava ve rüzgâr ne olursa olsun Tolga hep sakindi; ilk günden kendimizi tamamen güvende hissettik.”</p>
+          <p class="yorum-kaynak">Click&amp;Boat, Mayıs 2026</p>
+        </div>
+      </div>
       <p style="margin:0">Doğrudan rezervasyonlarda iptal: kiralama tarihine 60 gün ve daha fazla kala iptal edilirse ödenen tutarın tamamı, 30-59 gün kala %50'si iade edilir; 30 günden az kala iade yapılmaz.</p>
     </div>
   </div>
