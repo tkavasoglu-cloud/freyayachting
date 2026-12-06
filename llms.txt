@@ -8,7 +8,7 @@ Tekneler: Freya (2024 model Bavaria Cruiser 46), Beneteau Oceanis 423 (2007) ve 
 <!-- KAYNAK:filo:llms-kurallar BAŞI (kod üretir, elle düzenlenmez) -->
 Freya için: Kalkış Cumartesi 15:00, dönüş Cuma 12:00 (6 gece, 7 gün). Kiralama yalnız haftalıktır; günübirlik kiralama yoktur. Beneteau Oceanis 423 ve Jeanneau Sun Odyssey 36i için: Kaptan fiyata dahil değildir, günlük ücretlidir; kaptansız kiralamada asgari şart: kabul edilen belgelerden biri (Amatör Denizci Belgesi, ICC, RYA Day Skipper - RYA Day Skipper genellikle ICC'ye eşdeğer kabul edilir) VE en az 100 saat tekne kullanma tecrübesi. Giriş Cumartesi 15:00. Kaptanlı kiralamada çıkış Cuma 12:00 (6 gece, 7 gün; hafta Cumartesi-Cuma), kaptansız kiralamada çıkış sonraki Cumartesi 09:00 (7 gece; hafta Cumartesiden Cumartesiye). Haftalık tekne fiyatı kaptanlı ve kaptansızda aynıdır; kaptanlı kiralamada kaptan ücreti 7 gün üzerinden hesaplanır. Bu teknelerde anında rezervasyon yoktur. Her talepte önce müsaitlik kontrol edilip misafire dönülür; uygunsa hafta, kaporası ilk yatırılan rezervasyonla kesinleşir; opsiyon uygulanmaz. Beneteau Oceanis 423 ve Jeanneau Sun Odyssey 36i için: Yakıt fiyata dahil değildir: tekne dolu depoyla teslim edilir ve dolu depoyla geri alınır; eksik kalan yakıtı misafir tamamlar.
 <!-- KAYNAK:filo:llms-kurallar SONU -->
-Rotalar Fethiye ve Göcek körfezini kapsar (Hamam Koyu, Yassıca Adaları, Bedri Rahmi Koyu, Tersane Adası, Ölüdeniz, Butterfly Valley, Gemiler Adası, Mavi Yolculuk güzergahı).
+Rotalar Fethiye ve Göcek körfezini kapsar (Hamam Koyu, Yassıca Adaları, Bedri Rahmi Koyu, Tersane Adası, Butterfly Valley, Gemiler Adası, Mavi Yolculuk güzergahı).
 
 İletişim: +90 533 811 00 50 · info@freyayachting.com · Ecesaray Marina, Fethiye, Muğla, Türkiye · Her gün 09:00-19:00.
 
