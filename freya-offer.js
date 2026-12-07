@@ -157,8 +157,11 @@ function showResult(data, payload) {
     box.appendChild(el('p', 'offer-result-extras-2026__title', 'Opsiyonel Ekstralar'));
     extras.forEach((e) => {
       const item = el('div', 'offer-extra-item-2026');
-      item.appendChild(el('span', null, e.name + ' — ' + e.desc));
-      item.appendChild(el('span', null, Number(e.total) === 0 ? 'Hediye' : '€' + Number(e.total).toLocaleString('tr-TR')));
+      // Günlük ücretli ekstra günlük ücretiyle yazılır; ekstraların haftalık toplamı yazılmaz (kiralama koşulları, Tolga 7 Ara 2026).
+      const birim = /gün/i.test(e.desc || '') ? ' / gün' : /hafta/i.test(e.desc || '') ? ' / hafta' : '';
+      const ucret = Number(e.unitPrice != null ? e.unitPrice : e.total);
+      item.appendChild(el('span', null, e.name));
+      item.appendChild(el('span', null, Number(e.total) === 0 ? 'Hediye' : '€' + ucret.toLocaleString('tr-TR') + birim));
       box.appendChild(item);
     });
     card.appendChild(box);
