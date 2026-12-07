@@ -117,7 +117,6 @@ function showResult(data, payload) {
   const occupancy = data.Occupancy || data.occupancy || 0;
   const minNights = data.MinNights || data.minNights;
   const minWarn = data.MinNightsWarning || data.minNightsWarning;
-  const allExtras = Number(data.AllExtrasTotal || data.allExtrasTotal || 0);
   const expiry = data.ExpiresAt || data.expiresAt;
 
   let extras = null;
@@ -128,7 +127,6 @@ function showResult(data, payload) {
     if (upsells && Array.isArray(upsells.mandatory)) mandatory = upsells.mandatory;
   } catch (e) { extras = null; }
 
-  const totalPrice = Number(price) + allExtras;
   const expiryDate = expiry
     ? new Date(expiry).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })
     : '';
@@ -150,13 +148,13 @@ function showResult(data, payload) {
   card.appendChild(resultRow('Misafir Sayısı', guests + ' misafir'));
   card.appendChild(resultRow('Sezon', SEASON_LABELS[season] || season));
   card.appendChild(resultRow('Aylık Doluluk', '%' + occupancy));
-  card.appendChild(resultRow('Tekne + Kaptan', '€' + Number(price).toLocaleString('tr-TR')));
-  // Zorunlu ekstralar (temizlik, transit log) toplama dahil; opsiyoneller aşağıda ayrı listelenir, toplama girmez.
+  card.appendChild(resultRow('Tekne (kaptan dahil)', '€' + Number(price).toLocaleString('tr-TR')));
+  // Zorunlu ekstralar (temizlik, transit log) tek tek gösterilir; genel toplam yazılmaz (kiralama koşulları: tekne + ekstra genel toplamı yazılmaz, toplamı ekibimiz iletir; Tolga 7 Ara 2026).
   mandatory.forEach((m) => card.appendChild(resultRow(m.name, '€' + Number(m.total).toLocaleString('tr-TR'))));
 
   if (extras) {
     const box = el('div', 'offer-result-extras-2026');
-    box.appendChild(el('p', 'offer-result-extras-2026__title', 'Opsiyonel Ekstralar (toplama dahil değil)'));
+    box.appendChild(el('p', 'offer-result-extras-2026__title', 'Opsiyonel Ekstralar'));
     extras.forEach((e) => {
       const item = el('div', 'offer-extra-item-2026');
       item.appendChild(el('span', null, e.name + ' — ' + e.desc));
@@ -166,10 +164,7 @@ function showResult(data, payload) {
     card.appendChild(box);
   }
 
-  const total = el('div', 'offer-result-total-2026');
-  total.appendChild(el('span', 'offer-result-row-2026__label', 'Toplam (zorunlu ekstralar dahil)'));
-  total.appendChild(el('span', 'offer-result-total-2026__value', '€' + totalPrice.toLocaleString('tr-TR')));
-  card.appendChild(total);
+  card.appendChild(el('p', 'offer-result-expiry-2026', 'Toplam tutarı ekibimiz size iletecek.'));
 
   if (expiryDate) {
     const p = el('p', 'offer-result-expiry-2026');
