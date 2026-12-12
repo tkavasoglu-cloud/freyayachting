@@ -33,10 +33,10 @@ Rotalar Fethiye ve Göcek körfezini kapsar (Hamam Koyu, Yassıca Adaları, Bedr
 
 ## İlkeler
 
-- Rezervasyon kapora ödenmesiyle kesinleşir; standart kapora kira bedelinin %50'sidir; Freya'da depozito alınmaz. Kalan bakiye ve ekstra ödemeler kiralama başlangıç günü ödenir.
+- Rezervasyon kapora ödenmesiyle kesinleşir; standart kapora kira bedelinin %50'sidir. Kalan bakiye ve ekstra ödemeler kiralama başlangıç günü ödenir.
 <!-- KAYNAK:depozito:llms BAŞI (kod üretir, elle düzenlenmez) -->
 - Hasar depozitosu (Beneteau Oceanis 423): Yalnız kaptansız (bareboat) kiralamada 1.000 EUR hasar depozitosu alınır; kaptanlı kiralamada depozito alınmaz. Depozitonuz hasarsız dönüşte, tur dönüşünde iade edilir.
 - Hasar depozitosu (Jeanneau Sun Odyssey 36i): Yalnız kaptansız (bareboat) kiralamada 1.000 EUR hasar depozitosu alınır; kaptanlı kiralamada depozito alınmaz. Depozitonuz hasarsız dönüşte, tur dönüşünde iade edilir.
 <!-- KAYNAK:depozito:llms SONU -->
 - İptal politikası (doğrudan rezervasyonlar): kiralama tarihine 60 gün ve üzeri kala iptalde ödenen tutarın tamamı, 30-59 gün kala %50'si iade edilir; 30 günden az kala iade yapılmaz. Rezervasyon bir platform üzerinden (ör. Click&Boat) yapıldıysa o platformun iptal politikası geçerli olabilir.
-- Freya'da Göcek içi yakıt fiyata dahildir; Göcek dışına çıkılırsa tekne dolu depoyla çıkar, dönüşte depoyu misafir tamamlar. Son temizlik 150 EUR ve transit log 100 EUR ayrıca ödenir. Göcek koylarında mapa / şamandıra ücreti (gecelik yaklaşık 70-80 EUR, tekne başına) deria.gov.tr üzerinden kredi kartıyla online ödenir.
+- Göcek koylarında mapa / şamandıra ücreti (gecelik yaklaşık 70-80 EUR, tekne başına) deria.gov.tr üzerinden kredi kartıyla online ödenir.
