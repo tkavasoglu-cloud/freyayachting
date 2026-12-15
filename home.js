@@ -16,6 +16,27 @@
   /* ── Offer bar → WhatsApp ── */
   var offerBar = document.getElementById('offerBar');
   if (offerBar) {
+    /* Kişi sayısı teknenin kapasitesine göre (Tolga, 15 Ara 2026). Kapasite seçeneğin data-kapasite'sinden (kod üretir: KAYNAK:filo:teklif-tekne,
+       kurallar.yaml / filo kaydı); burada sayı yazılmaz. "Fark Etmez" en büyük kapasite. Tekne değişince seçili sayı kapasiteyi aşarsa
+       sessizce değiştirilmez: seçim boşalır, misafir yeniden seçer (form gönderilmez). */
+    var boatSel = offerBar.querySelector('#offer-boat'), guestSel = offerBar.querySelector('#offer-guests');
+    var kapasiteUygula = function () {
+      var o = boatSel.options[boatSel.selectedIndex], kap = parseInt(o && o.getAttribute('data-kapasite'), 10), asti = false;
+      Array.prototype.forEach.call(guestSel.options, function (g) {
+        var n = parseInt(g.value, 10); if (!n) return;
+        var kapali = kap > 0 && n > kap; g.disabled = kapali; g.hidden = kapali; if (kapali && g.selected) asti = true;
+      });
+      if (asti) {
+        guestSel.value = '';
+        guestSel.setCustomValidity(EN ? "The selected number of guests is more than this yacht takes; please choose again." : 'Seçilen kişi sayısı bu teknenin kapasitesini aşıyor; lütfen yeniden seçin.');
+        guestSel.reportValidity();
+      }
+    };
+    if (boatSel && guestSel) {
+      guestSel.addEventListener('change', function () { guestSel.setCustomValidity(''); });
+      boatSel.addEventListener('change', kapasiteUygula);
+      kapasiteUygula();
+    }
     offerBar.addEventListener('submit', function (e) {
       e.preventDefault();
       var date  = offerBar.querySelector('#offer-date').value;
@@ -30,7 +51,7 @@
 
       var noPref = boat === 'Fark Etmez' || boat === 'No preference';
       var message = EN
-        ? "Hello, I'd like a quote for " + guestCount + ' guests' + (noPref ? '' : ' on ' + boat) + ' on ' + dateText + '.'
+        ? "Hello, I'd like a quote for " + guestCount + (guestCount === '1' ? ' guest' : ' guests') + (noPref ? '' : ' on ' + boat) + ' on ' + dateText + '.'
         : (noPref
           ? 'Merhaba, ' + dateText + ' için ' + guestCount + ' kişilik rezervasyon hakkında teklif almak istiyorum.'
           : 'Merhaba, ' + dateText + ' için ' + guestCount + ' kişilik ' + boat + ' rezervasyonu hakkında teklif almak istiyorum.');

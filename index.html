@@ -227,20 +227,32 @@
   </div>
   <div class="offer-bar-2026__field">
     <label for="offer-guests">Kişi Sayısı</label>
-    <select id="offer-guests" name="guests">
-      <option>2 Kişi</option>
-      <option>4 Kişi</option>
-      <option selected>6 Kişi</option>
-      <option>7 Kişi</option>
+    <!-- KAYNAK:filo:teklif-kisi BAŞI (kod üretir, elle düzenlenmez) -->
+    <select id="offer-guests" name="guests" required>
+      <option value="" disabled hidden>Kişi sayısı seçin</option>
+      <option value="1">1 Kişi</option>
+      <option value="2">2 Kişi</option>
+      <option value="3">3 Kişi</option>
+      <option value="4">4 Kişi</option>
+      <option value="5">5 Kişi</option>
+      <option value="6" selected>6 Kişi</option>
+      <option value="7">7 Kişi</option>
+      <option value="8">8 Kişi</option>
     </select>
+    <!-- KAYNAK:filo:teklif-kisi SONU -->
   </div>
   <div class="offer-bar-2026__field">
     <label for="offer-boat">Tekne</label>
+    <!-- KAYNAK:filo:teklif-tekne BAŞI (kod üretir, elle düzenlenmez) -->
     <select id="offer-boat" name="boat">
-      <option selected>Fark Etmez</option>
-      <option>Freya · Bavaria 46</option>
-      <option>Beneteau Oceanis 423</option>
+      <option selected data-kapasite="8">Fark Etmez</option>
+      <option data-kapasite="7">Freya · Bavaria Cruiser 46</option>
+      <option data-kapasite="6">Beneteau Oceanis 423</option>
+      <option data-kapasite="6">Jeanneau Sun Odyssey 36i</option>
+      <option data-kapasite="8">Leopard 45</option>
+      <option data-kapasite="8">Leopard 43</option>
     </select>
+    <!-- KAYNAK:filo:teklif-tekne SONU -->
   </div>
   <button type="submit" class="btn-2026 btn-2026--primary offer-bar-2026__submit">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
