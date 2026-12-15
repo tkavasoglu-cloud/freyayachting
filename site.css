@@ -60,7 +60,7 @@ body.redesign-2026 {
   --flame-hover: #FF7A3C;  /* lighter neon shade for button hover */
   --neon-green:       #39FF14; /* header "Anında Teklif Al" only — navy text 10.75:1, measured with scripts/contrast.py */
   --neon-green-hover: #2FE010;
-  --danger:      #C0392B; /* invalid promo / not-available / error states — 5.44:1 on white card, 5.03:1 on --bg, both AA pass (scripts/contrast.py) */
+  --danger:      #C0392B; /* not-available / error states — 5.44:1 on white card, 5.03:1 on --bg, both AA pass (scripts/contrast.py) */
   --danger-bg:   rgba(192,57,43,0.08); /* decorative wash behind danger banners, text on top is --danger */
 
   --section-gap: clamp(64px, 8vw, 112px); /* the ONLY spacing token for section rhythm — every .section-2026 uses this, no per-section overrides */
@@ -591,18 +591,6 @@ body.redesign-2026 .footer-bottom { border-top-color: rgba(255,255,255,0.12); }
 
 .offer-wrap-2026 { max-width: 560px; }
 
-.offer-promo-2026 { display: flex; gap: 8px; }
-.offer-promo-2026 input { flex: 1; text-transform: uppercase; letter-spacing: 0.08em; }
-.offer-promo-2026__btn {
-  width: 46px; flex-shrink: 0; border: 1.5px solid var(--border); background: var(--card); border-radius: var(--radius-sm);
-  color: var(--text-muted); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 160ms ease;
-}
-.offer-promo-2026__btn:hover { border-color: var(--navy); color: var(--navy); }
-.offer-promo-2026__btn.valid { background: var(--neon-green); border-color: var(--neon-green); color: var(--text-navy); }
-.offer-promo-2026__btn.invalid { background: var(--danger); border-color: var(--danger); color: #fff; }
-.offer-promo-2026__status { font-size: 0.8125rem; margin-top: 6px; min-height: 18px; }
-.offer-promo-2026__status.valid { color: var(--navy); }
-.offer-promo-2026__status.invalid { color: var(--danger); }
 
 .offer-spinner-2026 { display: none; width: 20px; height: 20px; border: 2.5px solid rgba(14,42,71,0.25); border-top-color: var(--navy); border-radius: 50%; margin: 0 auto; animation: offer-spin-2026 700ms linear infinite; }
 @keyframes offer-spin-2026 { to { transform: rotate(360deg); } }
@@ -616,7 +604,6 @@ body.redesign-2026 .footer-bottom { border-top-color: rgba(255,255,255,0.12); }
 .offer-result-card-2026::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--neon-green); }
 .offer-badge-2026 { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: var(--radius-pill); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em; margin: 0 8px 12px 0; }
 .offer-badge-2026--available { background: var(--neon-green); color: var(--text-navy); }
-.offer-badge-2026--promo { background: var(--navy-3); color: var(--text-navy); }
 .offer-result-card-2026 h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--text-navy); margin: 4px 0 16px; letter-spacing: 0.015em; }
 .offer-result-row-2026 { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.9375rem; }
 .offer-result-row-2026:last-of-type { border-bottom: none; }

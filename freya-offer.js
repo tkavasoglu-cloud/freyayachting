@@ -1,49 +1,12 @@
 /* ══════════════════════════════════════════════════════════
    FREYA YACHTING — freya-offer.html only: teklif formu.
-   Promosyon kodu doğrulama (client-side) + n8n webhook'una POST
-   ederek dinamik fiyat teklifi alma. Türkçe, tek dil.
+   n8n webhook'una POST ederek dinamik fiyat teklifi alma. Türkçe, tek dil.
+   Promosyon kodu yok (Tolga, 15 Ara 2026: kodları Tolga vermedi; kutu ve indirim hesabı kaldırıldı).
 ══════════════════════════════════════════════════════════ */
 
 const WEBHOOK_URL = 'https://n8n.freyayachting.com/webhook/offer-request';
 
-const PROMO_CODES = {
-  SUMMER10: { discount: 10, type: 'percent' },
-  EARLY15: { discount: 15, type: 'percent' },
-  WELCOME5: { discount: 5, type: 'percent' },
-  VIP20: { discount: 20, type: 'percent' },
-  FLAT200: { discount: 200, type: 'fixed' },
-};
-
 const SEASON_LABELS = { HIGH: 'Yüksek Sezon', MID: 'Orta Sezon', LOW: 'Düşük Sezon' };
-
-let activePromo = null;
-
-function applyPromo() {
-  const input = document.getElementById('inputPromo');
-  const status = document.getElementById('promoStatus');
-  const btn = document.getElementById('promoApplyBtn');
-  const code = input.value.trim().toUpperCase();
-
-  btn.classList.remove('valid', 'invalid');
-  status.classList.remove('valid', 'invalid');
-
-  if (!code) { activePromo = null; status.textContent = ''; return; }
-
-  const promo = PROMO_CODES[code];
-  if (promo) {
-    activePromo = { code, ...promo };
-    btn.classList.add('valid');
-    status.classList.add('valid');
-    status.textContent = promo.type === 'percent'
-      ? '%' + promo.discount + ' indirim uygulanacak.'
-      : '€' + promo.discount + ' indirim uygulanacak.';
-  } else {
-    activePromo = null;
-    btn.classList.add('invalid');
-    status.classList.add('invalid');
-    status.textContent = 'Geçersiz kod.';
-  }
-}
 
 async function submitForm() {
   const btn = document.getElementById('btnSubmit');
@@ -105,11 +68,7 @@ function resultRow(label, value) {
 function showResult(data, payload) {
   const area = document.getElementById('resultArea');
 
-  let price = Number(data.DynamicPrice || data.dynamicPrice);
-  if (activePromo) {
-    price = activePromo.type === 'percent' ? price * (1 - activePromo.discount / 100) : price - activePromo.discount;
-    price = Math.max(0, Math.round(price / 10) * 10);
-  }
+  const price = Number(data.DynamicPrice || data.dynamicPrice);
 
   const season = data.Season || data.season;
   const nights = data.Nights || data.nights || payload.nights;
@@ -138,10 +97,6 @@ function showResult(data, payload) {
   }
 
   card.appendChild(el('span', 'offer-badge-2026 offer-badge-2026--available', 'Müsait'));
-  if (activePromo) {
-    const promoLabel = activePromo.code + (activePromo.type === 'percent' ? ' (-%' + activePromo.discount + ')' : ' (-€' + activePromo.discount + ')');
-    card.appendChild(el('span', 'offer-badge-2026 offer-badge-2026--promo', promoLabel));
-  }
 
   card.appendChild(el('h2', null, 'Teklifiniz'));
   card.appendChild(resultRow('Başlangıç Tarihi', payload.startDate + ' · ' + nights + ' gece'));
