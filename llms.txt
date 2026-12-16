@@ -24,6 +24,10 @@ Rotalar Fethiye ve Göcek körfezini kapsar (Hamam Koyu, Yassıca Adaları, Bedr
 - [Beneteau Oceanis 423 (English)](https://freyayachting.com/en/beneteau-oceanis-423.html): weekly charter with or without a skipper; specifications, weekly rates and terms.
 - [Jeanneau Sun Odyssey 36i](https://freyayachting.com/jeanneau-sun-odyssey-36i.html): kaptanlı ya da kaptansız haftalık kiralama; teknik özellikler, haftalık fiyatlar, dahil olanlar ve koşullar.
 - [Jeanneau Sun Odyssey 36i (English)](https://freyayachting.com/en/jeanneau-sun-odyssey-36i.html): weekly charter with or without a skipper; specifications, weekly rates and terms.
+- [Leopard 45](https://freyayachting.com/leopard-45.html): kaptanlı haftalık kiralama; teknik özellikler, haftalık fiyatlar, dahil olanlar ve koşullar.
+- [Leopard 45 (English)](https://freyayachting.com/en/leopard-45.html): weekly charter with a skipper; specifications, weekly rates and terms.
+- [Leopard 43](https://freyayachting.com/leopard-43.html): kaptanlı haftalık kiralama; teknik özellikler, haftalık fiyatlar, dahil olanlar ve koşullar.
+- [Leopard 43 (English)](https://freyayachting.com/en/leopard-43.html): weekly charter with a skipper; specifications, weekly rates and terms.
 <!-- KAYNAK:filo:llms-sayfalar SONU -->
 - [Yelken Eğitimi](https://freyayachting.com/egitim.html): TYF sertifikalı, World Sailing onaylı YY-1/YY-2/YY-3 yelken kursları.
 - [Rota](https://freyayachting.com/rota.html): Fethiye ve Göcek körfezi yelken rotaları ve koy rehberi.
