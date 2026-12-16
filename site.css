@@ -480,8 +480,8 @@ body.redesign-2026 .faq-body-inner { border-top-color: var(--border); font-size:
 .week-card-2026--onrez .week-card-2026__status { background: var(--navy-3); color: var(--text-navy); }
 @media (hover: hover) and (pointer: fine) { .week-card-2026--onrez:hover { border-color: var(--navy-2); transform: translateY(-3px); box-shadow: 0 10px 26px rgba(14,42,71,0.14); } }
 
-.week-card-2026--dolu { opacity: 0.55; background: var(--navy-3); cursor: not-allowed; }
-.week-card-2026--dolu .week-card-2026__status { background: var(--border); color: var(--text-muted); }
+.week-card-2026--dolu { opacity: 1; background: rgba(14,42,71,.066); cursor: not-allowed; }
+.week-card-2026--dolu .week-card-2026__status { background: #EAEFF5; color: var(--text-navy); }
 
 .availability-fallback-2026 { text-align: center; font-size: 0.9375rem; color: var(--text-muted); display: flex; flex-direction: column; align-items: center; gap: 16px; }
 
